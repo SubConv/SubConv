@@ -8,7 +8,7 @@ dependencies = [
     "httpcore==1.0.9",
     "pydantic-settings>=2.16.1",
     "pyyaml>=6.0.3",
-    "uvicorn==0.54.0",
+    "uvicorn==0.56.0",
 ]
 
 [dependency-groups]
